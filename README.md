@@ -96,7 +96,7 @@ SNOWFLAKE_WAREHOUSE=COMPUTE_WH
 Run the schema setup:
 
 ```bash
-pnpm --filter @greenci/snowflake setup
+pnpm --filter @greenci/snowflake run setup
 ```
 
 The setup creates:
