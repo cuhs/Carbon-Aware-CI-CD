@@ -1,0 +1,19 @@
+{
+  "name": "greenci",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Carbon-aware CI/CD routing system for GitHub pull requests.",
+  "packageManager": "pnpm@9.15.1",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @greenci/mcp-server --filter @greenci/dashboard dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
